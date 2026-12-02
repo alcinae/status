@@ -1,7 +1,7 @@
 url: https://auth.alcinae.com/realms/alcinae/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 789
-lastUpdated: 2026-12-01T23:05:43.848Z
+responseTime: 1008
+lastUpdated: 2026-12-02T02:05:50.953Z
 startTime: 2026-09-16T11:26:45.360Z
 generator: Upptime <https://github.com/upptime/upptime>
