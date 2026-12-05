@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 775,
-    "timeDay": 925,
-    "timeWeek": 730,
-    "timeMonth": 714,
-    "timeYear": 775,
+    "time": 777,
+    "timeDay": 1129,
+    "timeWeek": 762,
+    "timeMonth": 721,
+    "timeYear": 777,
     "dailyMinutesDown": {
       "2026-09-29": 41
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 1286,
-    "timeDay": 1489,
-    "timeWeek": 1269,
-    "timeMonth": 1277,
-    "timeYear": 1286,
+    "time": 1289,
+    "timeDay": 1693,
+    "timeWeek": 1302,
+    "timeMonth": 1283,
+    "timeYear": 1289,
     "dailyMinutesDown": {
       "2026-09-29": 36
     }
@@ -50,11 +50,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 1241,
-    "timeDay": 1038,
-    "timeWeek": 1065,
-    "timeMonth": 1164,
-    "timeYear": 1241,
+    "time": 1240,
+    "timeDay": 939,
+    "timeWeek": 1053,
+    "timeMonth": 1161,
+    "timeYear": 1240,
     "dailyMinutesDown": {
       "2026-09-29": 32
     }
@@ -71,9 +71,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.92%",
     "time": 625,
-    "timeDay": 529,
-    "timeWeek": 573,
-    "timeMonth": 584,
+    "timeDay": 534,
+    "timeWeek": 572,
+    "timeMonth": 582,
     "timeYear": 625,
     "dailyMinutesDown": {
       "2026-09-17": 60,
@@ -92,9 +92,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 1164,
-    "timeDay": 1044,
-    "timeWeek": 1064,
-    "timeMonth": 1087,
+    "timeDay": 1051,
+    "timeWeek": 1033,
+    "timeMonth": 1085,
     "timeYear": 1164,
     "dailyMinutesDown": {
       "2026-09-29": 22
@@ -112,9 +112,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.78%",
     "time": 572,
-    "timeDay": 513,
-    "timeWeek": 527,
-    "timeMonth": 532,
+    "timeDay": 522,
+    "timeWeek": 521,
+    "timeMonth": 530,
     "timeYear": 572,
     "dailyMinutesDown": {
       "2026-09-17": 148,
@@ -134,9 +134,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1272,
-    "timeDay": 1293,
-    "timeWeek": 1222,
-    "timeMonth": 1231,
+    "timeDay": 1181,
+    "timeWeek": 1162,
+    "timeMonth": 1230,
     "timeYear": 1272,
     "dailyMinutesDown": {}
   },
@@ -152,9 +152,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 546,
-    "timeDay": 487,
-    "timeWeek": 498,
-    "timeMonth": 523,
+    "timeDay": 459,
+    "timeWeek": 494,
+    "timeMonth": 522,
     "timeYear": 546,
     "dailyMinutesDown": {
       "2026-09-17": 45
@@ -172,7 +172,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 637,
-    "timeDay": 612,
+    "timeDay": 591,
     "timeWeek": 561,
     "timeMonth": 609,
     "timeYear": 637,
@@ -190,9 +190,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 829,
-    "timeDay": 736,
-    "timeWeek": 748,
-    "timeMonth": 810,
+    "timeDay": 766,
+    "timeWeek": 755,
+    "timeMonth": 811,
     "timeYear": 829,
     "dailyMinutesDown": {}
   },
@@ -208,9 +208,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 489,
-    "timeDay": 510,
-    "timeWeek": 497,
-    "timeMonth": 477,
+    "timeDay": 533,
+    "timeWeek": 499,
+    "timeMonth": 478,
     "timeYear": 489,
     "dailyMinutesDown": {}
   },
@@ -225,11 +225,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.93%",
     "uptimeYear": "99.97%",
-    "time": 805,
-    "timeDay": 801,
-    "timeWeek": 711,
-    "timeMonth": 758,
-    "timeYear": 805,
+    "time": 804,
+    "timeDay": 799,
+    "timeWeek": 708,
+    "timeMonth": 757,
+    "timeYear": 804,
     "dailyMinutesDown": {
       "2026-11-24": 30
     }
@@ -246,9 +246,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 765,
-    "timeDay": 824,
-    "timeWeek": 727,
-    "timeMonth": 719,
+    "timeDay": 854,
+    "timeWeek": 724,
+    "timeMonth": 718,
     "timeYear": 765,
     "dailyMinutesDown": {}
   }
